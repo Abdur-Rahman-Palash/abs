@@ -24,3 +24,7 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Hide Next dev floating logo SVG (dev-only). */
+/* Matches the small 40x40 SVG used by the Next dev overlay — safe to remove in development */
+svg[viewBox="0 0 40 40"] { display: none !important; }

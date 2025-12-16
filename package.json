@@ -1,14 +1,16 @@
 {
-  "name": "abs",
-  "version": "0.1.0",
+  "name": "appointment-booking-system",
+  "version": "1.0.0",
+  "description": "A modern appointment booking system built with Next.js",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "next start -p 3000",
     "lint": "eslint"
   },
   "dependencies": {
+    "framer-motion": "^11.18.2",
     "next": "16.0.10",
     "react": "19.2.1",
     "react-dom": "19.2.1"
